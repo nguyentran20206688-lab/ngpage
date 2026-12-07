@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-07T13:10:51.382037",
+  "updated_at": "2026-12-07T13:10:53.872385",
   "users": [
     {
       "id": 999,
@@ -42,7 +42,7 @@
       "role": "member",
       "status": "active",
       "tier": "pro",
-      "is_gift": false,
+      "is_gift": true,
       "expires_at": "2029-06-23T17:43:31.361282",
       "device_id": null,
       "registered_device_id": null,
