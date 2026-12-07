@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-07T05:12:50.659Z",
+  "updated_at": "2026-12-07T13:10:50.024170",
   "users": [
     {
       "id": 999,
@@ -10,8 +10,10 @@
       "role": "admin",
       "status": "active",
       "tier": "unlimit",
+      "is_gift": false,
       "expires_at": null,
       "device_id": null,
+      "registered_device_id": null,
       "note": "",
       "created_at": "2026-11-26T15:39:05.982549",
       "last_login": "2026-11-27T10:47:23.762795"
@@ -24,8 +26,10 @@
       "role": "admin",
       "status": "active",
       "tier": "unlimit",
+      "is_gift": false,
       "expires_at": null,
       "device_id": null,
+      "registered_device_id": null,
       "note": "",
       "created_at": "2026-11-26T15:39:05.982549",
       "last_login": "2026-12-05T16:27:31.785356"
@@ -38,8 +42,10 @@
       "role": "member",
       "status": "active",
       "tier": "pro",
+      "is_gift": false,
       "expires_at": "2029-06-23T17:43:31.361282",
       "device_id": null,
+      "registered_device_id": null,
       "note": "Tạo bởi Quản trị viên",
       "created_at": "2026-11-26T17:43:31.361282",
       "last_login": "2026-11-26T22:27:18.384516"
@@ -52,8 +58,10 @@
       "role": "member",
       "status": "active",
       "tier": "unlimit",
+      "is_gift": false,
       "expires_at": "2027-11-27T11:46:20.817937",
       "device_id": null,
+      "registered_device_id": null,
       "note": "Tạo bởi Quản trị viên",
       "created_at": "2026-11-27T11:46:20.817937",
       "last_login": null
@@ -66,8 +74,10 @@
       "role": "member",
       "status": "active",
       "tier": "unlimit",
+      "is_gift": true,
       "expires_at": "2027-11-27T16:02:04.520430",
       "device_id": null,
+      "registered_device_id": null,
       "note": "Tạo bởi Quản trị viên",
       "created_at": "2026-11-27T16:02:04.520430",
       "last_login": null
@@ -84,7 +94,6 @@
       "expires_at": "2026-12-08T05:08:01.821Z",
       "device_id": null,
       "registered_device_id": null,
-      "active_session": null,
       "note": "🎁 Đăng ký từ ngpage.ap.vn — Tặng dùng thử 24h miễn phí",
       "created_at": "2026-12-07T05:08:01.821Z",
       "last_login": ""
@@ -101,44 +110,32 @@
       "expires_at": "2026-12-08T05:12:50.659Z",
       "device_id": null,
       "registered_device_id": null,
-      "active_session": null,
       "note": "🎁 Đăng ký từ ngpage.ap.vn — Tặng dùng thử 24h miễn phí",
       "created_at": "2026-12-07T05:12:50.659Z",
       "last_login": ""
     }
   ],
   "payment_config": {
-    "ngan_hang": "TCB",
-    "ngan_hang_ten": "Techcombank",
-    "so_tai_khoan": "8438586688",
+    "ngan_hang": "MB",
+    "ngan_hang_ten": "MB Bank",
+    "so_tai_khoan": "0105111811111",
     "chu_tai_khoan": "TRAN VAN NGUYEN",
-    "zalo_ho_tro": "0888806006",
+    "zalo_ho_tro": "0703914567",
     "telegram_ho_tro": "@No0102",
     "gia_goi": {
       "1m": {
-        "starter": 299000,
-        "pro": 499000,
-        "page200": 899000,
-        "unlimit": 899000
-      },
-      "6m": {
-        "starter": 1194000,
-        "pro": 1794000,
-        "page200": 2994000,
-        "unlimit": 2994000
+        "unlimit": 500000
       },
       "1y": {
-        "starter": 1500000,
-        "pro": 2388000,
-        "page200": 3588000,
-        "unlimit": 3588000
+        "unlimit": 2500000
+      },
+      "2y": {
+        "unlimit": 3500000
       },
       "lifetime": {
-        "starter": 1500000,
-        "pro": 2500000,
-        "unlimit": 3500000
+        "unlimit": 5000000
       }
     },
-    "hotline_phu": "0985.476.688"
+    "hotline_phu": ""
   }
 }
