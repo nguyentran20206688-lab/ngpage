@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-12T15:00:47.426386",
+  "updated_at": "2026-12-12T17:04:02.262714",
   "users": [
     {
       "id": 999,
@@ -21,7 +21,7 @@
     {
       "id": 1,
       "username": "admin123",
-      "password_hash": "8265fbcb6f36da6a15c1e6a7e56260e383bfeff478c6d7def56b3bca73860931",
+      "password_hash": "5a576b7cc3b9e460a31a025273a2fc03561ef3809f4325c9f9004dfcef3914df",
       "phone": "0888806006",
       "role": "admin",
       "status": "active",
