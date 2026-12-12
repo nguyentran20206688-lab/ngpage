@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "updated_at": "2026-12-12T17:04:02.262714",
+  "updated_at": "2026-12-12T17:04:11.628912",
   "users": [
     {
       "id": 999,
       "username": "admin",
-      "password_hash": "b41373b8d88157e03d7e8dfdcaa1ef3e46d81557cb7455cb0b5c30480faf7500",
+      "password_hash": "5a576b7cc3b9e460a31a025273a2fc03561ef3809f4325c9f9004dfcef3914df",
       "phone": "0985476688",
       "role": "admin",
       "status": "active",
