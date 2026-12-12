@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-12T15:00:42.129965",
+  "updated_at": "2026-12-12T15:00:47.426386",
   "users": [
     {
       "id": 999,
@@ -81,22 +81,6 @@
       "note": "Tạo bởi Quản trị viên",
       "created_at": "2026-11-27T16:02:04.520430",
       "last_login": null
-    },
-    {
-      "id": "u_710d1080",
-      "username": "nguyen123",
-      "password_hash": "00dfec0b$fff9ee75e6cf92583bc133c8f8f4601f3ebc87c0a08e15b636392748bc287e64",
-      "phone": "0985476688",
-      "role": "member",
-      "status": "active",
-      "tier": "trial",
-      "is_gift": true,
-      "expires_at": "2026-12-08T05:12:50.659Z",
-      "device_id": null,
-      "registered_device_id": null,
-      "note": "🎁 Đăng ký từ ngpage.ap.vn — Tặng dùng thử 24h miễn phí",
-      "created_at": "2026-12-07T05:12:50.659Z",
-      "last_login": ""
     },
     {
       "id": 1003,
